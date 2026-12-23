@@ -3,7 +3,7 @@ import { Col, Row } from 'reactstrap';
 import AnimatedDisplayCard from './AnimatedDisplayCard';
 import { selectFeaturedCampsite } from '../campsites/campsitesSlice';
 import { selectFeaturedPromotions } from '../promotions/promotionsSlice';
-import { selectFeaturedPartner } from '../partners/partnerSlice';
+import { selectFeaturedPartner } from '../partners/partnersSlice';
 
 const DisplayList = () => {
   const items = [selectFeaturedCampsite(), selectFeaturedPromotions(), selectFeaturedPartner()];
