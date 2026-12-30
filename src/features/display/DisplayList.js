@@ -3,13 +3,13 @@ import { Col, Row } from 'reactstrap';
 // import DisplayCard from './DisplayCard';
 import AnimatedDisplayCard from './AnimatedDisplayCard';
 import { selectFeaturedCampsite } from '../campsites/campsitesSlice';
-import { selectFeaturedPromotions } from '../promotions/promotionsSlice';
+import { selectFeaturedPromotion } from '../promotions/promotionsSlice';
 import { selectFeaturedPartner } from '../partners/partnersSlice';
 
 const DisplayList = () => {
   const items = useSelector((state) =>
     [selectFeaturedCampsite(state),
-      selectFeaturedPromotions(state),
+      selectFeaturedPromotion(state),
       selectFeaturedPartner(state)]);
 
   return (
