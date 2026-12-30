@@ -23,7 +23,7 @@ const CommentForm = ({campsiteId}) => {
     <>
       <Button outline onClick={() => setModalOpen(true)}><i className='fa fa-pencil fa-lg' /> Add Comment</Button>
       <Modal isOpen={modalOpen} toggle={() => setModalOpen(false)}>
-        <ModalHeader>Add Comment</ModalHeader>
+        <ModalHeader toggle={() => setModalOpen(false)}>Add Comment</ModalHeader>
         <ModalBody>
           <Formik initialValues={{
             rating: undefined,

@@ -6,7 +6,7 @@ import CommentForm from './CommentForm';
 const CommentsList = ({ campsiteId }) => {
   const comments = selectCommentsByCampsiteId(campsiteId);
 
-  if (comments && comments.length > 0) {
+  if (comments && comments.length >= 0) {
     return (
       <Col md='5' className='m-1'>
         <h4>Comments</h4>
@@ -19,7 +19,7 @@ const CommentsList = ({ campsiteId }) => {
   };
 
   return (
-    <Col md='5' className='m=1'>
+    <Col md='5' className='m`1'>
       There are no comments for this campsite yet.
     </Col>
   )
